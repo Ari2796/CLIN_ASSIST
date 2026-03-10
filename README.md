@@ -1,4 +1,4 @@
-# ClinAssist 🩺
+# ClinAssist
 
 **Speech-Driven Structured Clinical Intake & Triage System**
 
@@ -6,10 +6,10 @@ ClinAssist is an AI-powered medical intake assistant designed to automate the pr
 
 ---
 
-## ✨ Features
+## Features
 
 - **Voice-Native Interaction**: Hands-free clinical intake using frontend VAD (Voice Activity Detection) and high-accuracy STT (Speech-to-Text).
-- **Structured Data Extraction**: Automatically extracts 9 core clinical attributes from natural conversation using LLMs (Llama 3.1 / Gemini).
+- **Structured Data Extraction**: Automatically extracts 9 core clinical attributes from natural conversation using LLMs (Llama 3.1).
 - **Deterministic Risk Engine**: A rule-based safety layer that categorizes patient risk (Critical, High, Moderate, Low) based on severity and "Panic Keywords".
 - **Real-time Latency Telemetry**: Tracks performance metrics for STT, LLM, and TTS to ensure a responsive user experience.
 - **Local TTS Synthesis**: Uses Piper (ONNX) for sub-300ms speech synthesis with zero cloud dependency for audio generation.
@@ -17,29 +17,29 @@ ClinAssist is an AI-powered medical intake assistant designed to automate the pr
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |-----------|------------|
 | **Backend** | Python 3.11+, FastAPI, SQLite |
 | **STT (Ear)** | OpenAI Whisper-1 (via Nexus API) |
-| **LLM (Brain)** | Llama 3.1 8B (Groq) / Gemini 2.5 Flash |
+| **LLM (Brain)** | Llama 3.1 8B (Groq) |
 | **TTS (Voice)**| Piper (Local ONNX) |
 | **Frontend** | Vanilla JS, HTML5, CSS3 |
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Prerequisites
 - Python 3.11 or higher
-- [FFmpeg](https://ffmpeg.org/) (for audio processing)
+
 
 ### 2. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/clinassist.git
-cd clinassist
+git clone https://github.com/PARTHASARATHYPALANIALAGU/Clin_Assist.git
+cd Clin_Assist
 
 # Create a virtual environment
 python -m venv .venv
@@ -53,8 +53,8 @@ pip install -r requirements.txt
 Create a `.env` file in the root directory:
 ```env
 NEXUS_API_KEY=your_nexus_api_key
-NEXUS_BASE_URL=https://your-nexus-endpoint.com
-GROQ_API_KEY=your_groq_api_key  # Optional, for Llama-based extraction
+NEXUS_BASE_URL=your_nexus_base_url
+GROQ_API_KEY=your_groq_api_key  
 ```
 
 ### 4. Running the App
@@ -65,7 +65,7 @@ Visit `http://localhost:8000` to start the intake.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 - `main.py`: FastAPI entry point and API endpoints.
 - `intake.py`: The State Machine managing the conversation flow.
@@ -77,11 +77,8 @@ Visit `http://localhost:8000` to start the intake.
 
 ---
 
-## 🚨 Safety & Disclaimer
+## Safety & Disclaimer
 
 ClinAssist is an academic demonstration project. **It does not provide medical diagnosis, treatment advice, or prescriptions.** It is designed solely as a structured data collection tool to assist healthcare providers in triage workflows.
 
 ---
-
-## 📜 License
-Educational use only. See `LICENSE` for details (if applicable).
